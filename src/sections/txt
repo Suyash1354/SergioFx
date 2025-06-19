@@ -1,0 +1,51 @@
+import React, { useEffect } from "react";
+import heroBg from "../assets/hero-bg.jpg";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
+
+
+const Hero = () => {
+ 
+
+  return (
+    <>
+      <div
+  className="TOP-PART absolute top-0 w-full h-[50%] bg-amber-400 flex justify-center overflow-hidden"
+  
+>
+  <h1 className="relative top-[25%] text-[27vw] font-[Galgo-Bold]">
+    SUYASH
+  </h1>
+</div>
+
+        <div className="BOTTOM-PART absolute bottom-0 w-full h-[50%] flex justify-center bg-amber-800 overflow-hidden">
+          <h1 className=" relative bottom-[75%] text-[27vw] font-[Galgo-Bold] text-white">
+            SUYASH
+          </h1>
+
+          <div className="absolute bottom-4 flex justify-between items-center w-full px-8 font-[Galgo-SemiBold] text-[0.7vw]">
+            <h4>Instagram</h4>
+            <div className="flex flex-col justify-center items-center ">
+              <h4 className=" leading-4 ">
+                Creativity isn’t just part of my process it’s my default setting{" "}
+                <br /> Every pixel, every line of code, tells a story I’m proud
+                to shape
+              </h4>
+            </div>
+            <h4>Linkdin</h4>
+          </div>
+        </div>
+
+        <div className="BEHIND-IMAGE w-full h-screen">
+          <img
+            className="w-full h-screen object-cover object-top"
+            src={heroBg}
+            alt=""
+          />
+        </div>
+      
+    </>
+  );
+};
+
+export default Hero;

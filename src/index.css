@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "HKGroteskWide-ExtraBold";
+    src: url(./fonts/HKGroteskWide-ExtraBold.otf);
+}
+
+@font-face {
+    font-family: "HKGroteskWide-SemiBold";
+    src: url(./fonts/HKGroteskWide-SemiBold.otf);
+}
+
+@font-face {
+    font-family: "Galgo-Bold" ;
+    src: url(./fonts/Galgo/Galgo-Bold.ttf);
+}
+
+@font-face {
+    font-family: "Galgo-SemiBold" ;
+    src: url(./fonts/HKGroteskWide-SemiBold.otf);
+}
