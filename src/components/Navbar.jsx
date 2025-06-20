@@ -4,7 +4,7 @@ const Navbar = () => {
   return (
     <>
 
-    <nav className='w-full h-15 flex justify-between px-8 items-center fixed z-10 font-[Galgo-SemiBold] text-[#FE2726]'>
+    <nav className='w-full h-15 flex justify-between px-8 items-center fixed z-15 font-[Galgo-SemiBold] text-[#FE2726]'>
 
       <h1>SergioFx</h1>
 
