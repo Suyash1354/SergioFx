@@ -49,3 +49,29 @@ const Hero = () => {
 };
 
 export default Hero;
+
+
+
+
+export default function AnimatedSection() {
+  const topRef = useRef(null);
+  const bottomRef = useRef(null);
+  const bgRef = useRef(null);
+  const containerRef = useRef(null); // one trigger for all
+
+  useEffect(() => {
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: containerRef.current,
+        start: "top top",
+        end: "+=300%",
+        markers: true,
+        scrub: true,
+      },
+    });
+
+    // Zoom the background
+    tl.to(bgRef.current, { scale: 1.2, ease: "steps(12)" }, 0);
+    tl.to(topRef.current, { yPercent: -100, ease: "steps(12)" }, 0);
+    tl.to(bottomRef.current, { yPercent: 100, ease: "steps(12)" }, 0);
+  }, []);

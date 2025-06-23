@@ -20,4 +20,8 @@
     src: url(./fonts/HKGroteskWide-SemiBold.otf);
 }
 
+@font-face {
+    font-family:" round8-four";
+    src: url(./fonts/round-8/round8-four.otf);
+}
 
