@@ -75,3 +75,12 @@ export default function AnimatedSection() {
     tl.to(topRef.current, { yPercent: -100, ease: "steps(12)" }, 0);
     tl.to(bottomRef.current, { yPercent: 100, ease: "steps(12)" }, 0);
   }, []);
+
+
+
+  Creative Web Developer & Modern Designer
+[Your Name]
+
+[Your Name] is a creative web developer and modern designer who blends clean code with bold aesthetics. With a passion for intuitive user experiences and responsive design, [he/she/they] crafts digital products that are both functional and visually compelling.
+
+Outside of work, [Your Name] enjoys creating cinematic videos, VFX projects, and story-driven short films. As a visual storyteller and sketch artist, [he/she/they] constantly explores new ways to merge technology with art and emotion.

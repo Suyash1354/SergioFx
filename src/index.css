@@ -25,3 +25,6 @@
     src: url(./fonts/round-8/round8-four.otf);
 }
 
+body {
+  @apply bg-[#271E20];
+}
