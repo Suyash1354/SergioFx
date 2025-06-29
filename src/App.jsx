@@ -17,13 +17,12 @@ function App() {
     let loadedCount = 0;
 
     const finishLoading = () => {
-      // Smooth fade-out effect
       const loader = document.getElementById("loader-bg");
       if (loader) {
         loader.classList.add("opacity-0");
         setTimeout(() => {
           setIsLoading(false);
-        }, 700); // match the CSS transition duration
+        }, 700); // Wait for fade-out to complete
       } else {
         setIsLoading(false);
       }
@@ -32,12 +31,12 @@ function App() {
     const checkIfDone = () => {
       loadedCount++;
       if (loadedCount === images.length) {
-        setTimeout(finishLoading, 2000); // Artificial delay
+        finishLoading(); // ✅ removed artificial delay
       }
     };
 
     if (images.length === 0) {
-      setTimeout(finishLoading, 2000);
+      finishLoading(); // ✅ removed delay here too
     } else {
       images.forEach((img) => {
         if (img.complete) {
@@ -53,7 +52,11 @@ function App() {
   return (
     <>
       {isLoading && <Loader />}
-      <main className={`transition-opacity duration-700 ${isLoading ? "opacity-0" : "opacity-100"}`}>
+      <main
+        className={`transition-opacity duration-700 ${
+          isLoading ? "opacity-0" : "opacity-100"
+        }`}
+      >
         <Navbar />
         <Hero />
         <About />
