@@ -58,7 +58,7 @@ const HireMe = () => {
         {/* Hoverable Button */}
         <div
           ref={textWrapperRef}
-          className="w-60 h-60 rounded-full bg-[#271E20] flex items-center justify-center overflow-hidden absolute cursor-pointer z-20"
+          className="w-60 h-60 rounded-full bg-[#271E20] flex items-center justify-center overflow-hidden absolute z-20"
         >
           {/* Animated Overlay */}
           <div
