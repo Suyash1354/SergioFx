@@ -1,10 +1,10 @@
 import React from "react";
 import ProjectImage from "./ProjectImage";
-import Proj1 from "../assets/Proj1.png";
-import Proj2 from "../assets/Proj2.png";
-import Proj3 from "../assets/Proj3.png";
-import Proj4 from "../assets/Proj4.png";
-import Proj5 from "../assets/Proj5.png";
+import proj1 from "../assets/Proj1.png";
+import proj2 from "../assets/Proj2.png";
+import proj3 from "../assets/Proj3.png";
+import proj4 from "../assets/Proj4.png";
+import proj5 from "../assets/Proj5.png";
 
 const Projects = () => {
   return (
@@ -25,12 +25,12 @@ const Projects = () => {
         {/* Row 1 */}
         <div className="w-full flex justify-center gap-6">
           <ProjectImage
-            src={Proj4}
+            src={proj4}
             text="FRACTURE-STORE"
             link="https://fracturestore.netlify.app"
           />
           <ProjectImage
-            src={Proj2}
+            src={proj2}
             text="AGENCY"
             link="https://www.synx.ninja"
           />
@@ -39,12 +39,12 @@ const Projects = () => {
         {/* Row 2 */}
         <div className="w-full flex justify-center gap-6">
           <ProjectImage
-            src={Proj3}
+            src={proj3}
             text="PAPER PORTFOLIO"
             link="https://paperportfolioo.netlify.app"
           />
           <ProjectImage
-            src={Proj1}
+            src={proj1}
             text="SHOWCASE"
             link="https://zerocodegeass.netlify.app"
           />
@@ -53,7 +53,7 @@ const Projects = () => {
         {/* Row 3 (only one project, centered) */}
         <div className="w-full flex justify-center">
           <ProjectImage
-            src={Proj5}
+            src={proj5}
             text="PIXIO"
             link="https://pixio-inky.vercel.app"
           />
