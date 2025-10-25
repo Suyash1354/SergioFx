@@ -21,31 +21,6 @@ const Projects = () => {
         <div className="w-full h-[40%] px-6 gap-6 flex">
          
 
-           <ProjectImage
-            src={Proj4}
-            text="FRACTURE-STORE"
-            link="https://fracturestore.netlify.app"
-            className = ""
-          />
-          <ProjectImage
-            src={Proj2}
-            text="AGENCY"
-            link="https://www.synx.ninja"
-          />
-        </div>
-        <div className="w-full h-[50%] px-6 gap-6 flex py-6 justify-center">
-          <ProjectImage
-            src={Proj3}
-            text="PAPER PORTFOLIO"
-            link="https://paperportfolioo.netlify.app"
-            className = ""
-          />
-
-           <ProjectImage
-            src={Proj1}
-            text="SHOWCASE"
-            link="https://zerocodegeass.netlify.app"
-          />
          
         </div>
       </div>
