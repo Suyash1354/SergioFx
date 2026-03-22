@@ -1,10 +1,10 @@
 import React from "react";
 import ProjectImage from "./ProjectImage";
-import proj1 from "../assets/proj1.png";
-import proj2 from "../assets/proj2.png";
-import proj3 from "../assets/proj3.png";
-import proj4 from "../assets/proj4.png";
-import proj5 from "../assets/proj5.png";
+import proj1 from "../assets/Proj1.png";
+import proj2 from "../assets/Proj2.png";
+import proj3 from "../assets/Proj3.png";
+import proj4 from "../assets/proj4.png";  // already correct
+import proj5 from "../assets/proj5.png";  // already correct
 
 const Projects = () => {
   return (
