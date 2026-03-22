@@ -31,8 +31,8 @@ const Projects = () => {
           />
           <ProjectImage
             src={proj2}
-            text="AGENCY"
-            link="https://www.synx.ninja"
+            text="F1:The Movie"
+            link="https://f1themovie.netlify.app"
           />
         </div>
 
@@ -40,13 +40,13 @@ const Projects = () => {
         <div className="w-full flex justify-center gap-6">
           <ProjectImage
             src={proj3}
-            text="PAPER PORTFOLIO"
-            link="https://paperportfolioo.netlify.app"
+            text="Bleach Drip"
+            link="https://bleachdrip.netlify.app"
           />
           <ProjectImage
             src={proj1}
-            text="SHOWCASE"
-            link="https://zerocodegeass.netlify.app"
+            text="Pulse"
+            link="https://pulsemedicard.netlify.app"
           />
         </div>
 
