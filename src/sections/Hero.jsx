@@ -57,7 +57,7 @@ export default function AnimatedSection() {
 
             <div className="absolute bottom-8 flex justify-between h-8 text-[#D6C4BA] w-full px-8 text-[0.7vw] font-[Galgo-SemiBold]">
   {/* Instagram Link */}
-  <div className="INSTA-CONTAINER mt-2 overflow-hidden cursor-pointer">
+  <div className="INSTA-CONTAINER mt-2 overflow-hidden cursor-pointer h-4 ">
     <a
       href="https://www.instagram.com/suyash_1354?igsh=MnMyY2xheHAybjV5" // Replace with your actual username
       target="_blank"
@@ -83,7 +83,7 @@ export default function AnimatedSection() {
   </div>
 
   {/* LinkedIn Link */}
-  <div className="LINKDIN-CONTAINER mt-2 overflow-hidden cursor-pointer">
+  <div className="LINKDIN-CONTAINER mt-2 overflow-hidden cursor-pointer h-4 ">
     <a
       href="https://www.linkedin.com/in/suyashpatil13/" // Replace with your actual LinkedIn
       target="_blank"
