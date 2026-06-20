@@ -1,10 +1,10 @@
 import React from "react";
 import ProjectImage from "./ProjectImage";
-import proj1 from "../assets/Proj1.png";
-import proj2 from "../assets/Proj2.png";
-import proj3 from "../assets/Proj3.png";
-import proj4 from "../assets/proj4.png";  // already correct
-import proj5 from "../assets/proj5.png";  // already correct
+import proj1 from "../assets/Proj1.webp";
+import proj2 from "../assets/Proj2.webp";
+import proj3 from "../assets/Proj3.webp";
+import proj4 from "../assets/proj4.webp";  // already correct
+import proj5 from "../assets/proj5.webp";  // already correct
 
 const Projects = () => {
   return (
@@ -26,13 +26,13 @@ const Projects = () => {
         <div className="w-full flex justify-center gap-6">
           <ProjectImage
             src={proj4}
-            text="FRACTURE-STORE"
-            link="https://fracturestore.netlify.app"
+            text="Anne Bloom"
+            link="https://annebloom.netlify.app"
           />
           <ProjectImage
             src={proj2}
-            text="F1:The Movie"
-            link="https://f1themovie.netlify.app"
+            text="noiredenim"
+            link="https://noiredenim.netlify.app"
           />
         </div>
 
@@ -40,13 +40,13 @@ const Projects = () => {
         <div className="w-full flex justify-center gap-6">
           <ProjectImage
             src={proj3}
-            text="Bleach Drip"
-            link="https://bleachdrip.netlify.app"
+            text="Breaking Bad"
+            link="https://breakingbadshow.netlify.app"
           />
           <ProjectImage
             src={proj1}
-            text="Pulse"
-            link="https://pulsemedicard.netlify.app"
+            text="AOT-SAGA"
+            link="https://aotsaga.netlify.app"
           />
         </div>
 
@@ -54,8 +54,8 @@ const Projects = () => {
         <div className="w-full flex justify-center">
           <ProjectImage
             src={proj5}
-            text="PIXIO"
-            link="https://pixio-inky.vercel.app"
+            text="Fracture Store"
+            link="https://fracturestore.netlify.app"
           />
         </div>
       </div>

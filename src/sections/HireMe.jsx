@@ -112,7 +112,7 @@ const HireMe = () => {
 
         {/* X */}
         <a
-          href="https://www.instagram.com/suyash_1354?igsh=MnMyY2xheHAybjV5"
+          href="https://x.com/suyash_1354"
           target="_blank"
           rel="noopener noreferrer"
           className="overflow-hidden h-6 mt-2"

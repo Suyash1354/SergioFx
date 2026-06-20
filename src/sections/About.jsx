@@ -56,7 +56,7 @@ const About = () => {
   </div>
 
   <div ref={txt_2} className="TXT-2 flex -ml-[12vw]">
-    <h1 className="-rotate-6">selected work 2025</h1>
+    <h1 className="-rotate-6">selected work 2026</h1>
   </div>
 
 </div>

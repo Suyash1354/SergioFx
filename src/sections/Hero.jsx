@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import heroBg from "../assets/hero-bg-5.png";
+import heroBg from "../assets/hero-bg-5.webp";
 import { useGSAP } from "@gsap/react";
 import { motion } from "motion/react";
 
@@ -56,10 +56,10 @@ export default function AnimatedSection() {
             </h1>
 
             <div className="absolute bottom-8 flex justify-between h-8 text-[#D6C4BA] w-full px-8 text-[0.7vw] font-[Galgo-SemiBold]">
-  {/* Instagram Link */}
+  {/* gITHUB Link */}
   <div className="INSTA-CONTAINER mt-2 overflow-hidden cursor-pointer h-4 ">
     <a
-      href="https://www.instagram.com/suyash_1354?igsh=MnMyY2xheHAybjV5" // Replace with your actual username
+      href="https://github.com/Suyash1354" // Replace with your actual username
       target="_blank"
       rel="noopener noreferrer"
     >
@@ -67,8 +67,8 @@ export default function AnimatedSection() {
         transition={{ type: "spring", stiffness: 300, damping: 20 }}
         whileHover={{ y: -20 }}
       >
-        <h4>INSTAGRAM</h4>
-        <h4>INSTAGRAM</h4>
+        <h4>GITHUB</h4>
+        <h4>GITHUB</h4>
       </motion.div>
     </a>
   </div>
